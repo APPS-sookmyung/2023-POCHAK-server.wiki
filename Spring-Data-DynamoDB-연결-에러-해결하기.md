@@ -1,3 +1,4 @@
+# Troubleshooting process for spring data dynamodb connection error
 ## 문제 상황
 - spring data dynamodb 사용 후, repository에서 `BeanCreationException` 발생
 - Partition Key와 Sort Key를 같이 사용하는 경우, CrudRepository를 사용할 때 PK와 SK를 조합한 Id 클래스가 따로 있어야 함.
