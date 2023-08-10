@@ -1,4 +1,18 @@
-# 📸 POCHAK
-Server Team
-- [Github Repository](https://github.com/APPS-sookmyung/2023-POCHAK-server)
+# 📸 POCHAK - SERVER
 
+## 📒 WWL (What We Learned)
+- [☁️ DynamoDB 쿼리 및 스캔 작업 정리](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/DynamoDB-%EC%BF%BC%EB%A6%AC-%EB%B0%8F-%EC%8A%A4%EC%BA%94-%EC%9E%91%EC%97%85-%EC%A0%95%EB%A6%AC)
+
+## 🎯 Troubleshooting
+- [🛠️ Spring Data DynamoDB 연결 에러 해결 과정](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/Spring-Data-DynamoDB-%EC%97%B0%EA%B2%B0-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
+- [🔥 LocalDateTime 저장 에러 해결하기](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/LocalDateTime-%EC%A0%80%EC%9E%A5-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
+- [🥊 Type Error 해결하기 - @DynamoDBTyped](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/Type-Error-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0-%E2%80%90-@DynamoDBTyped)
+- [🍰 상속받은 클래스의 attribute가 저장되지 않을 때](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/%EC%83%81%EC%86%8D%EB%B0%9B%EC%9D%80-%ED%81%B4%EB%9E%98%EC%8A%A4%EC%9D%98-attribute%EA%B0%80-%EC%A0%80%EC%9E%A5%EB%90%98%EC%A7%80-%EC%95%8A%EC%9D%84-%EB%95%8C)
+
+## 🤝 Team Rules
+- [🖱️ Github rule]()
+
+## 🛠️ Work Process
+- [🎶 Github Repository](https://github.com/APPS-sookmyung/2023-POCHAK-server)
+- [🐇 POCHAK server - sprint #1]()
+- [🐇 POCHAK server - sprint #2]()
