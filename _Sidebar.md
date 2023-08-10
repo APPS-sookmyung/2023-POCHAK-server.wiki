@@ -6,7 +6,7 @@
 ## 🎯 Troubleshooting
 - [🛠️ Spring Data DynamoDB 연결 에러 해결 과정](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/Spring-Data-DynamoDB-%EC%97%B0%EA%B2%B0-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
 - [🔥 LocalDateTime 저장 에러 해결하기](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/LocalDateTime-%EC%A0%80%EC%9E%A5-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
-- [🥊 Type Error 해결하기]()
+- [🥊 Type Error 해결하기 - @DynamoDBTyped](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/Type-Error-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0-%E2%80%90-@DynamoDBTyped)
 - [🍰 상속받은 클래스의 attribute가 저장되지 않을 때]()
 
 ## 🤝 Team Rules
