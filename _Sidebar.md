@@ -13,6 +13,5 @@
 - [🖱️ Github rule]()
 
 ## 🛠️ Work Process
-- [👨‍👩‍👧‍👦 로그인 작업 - goeun](https://github.com/APPS-sookmyung/2023-POCHAK-server/issues/7)
-- [🧑‍🦰 프로필 작업 - jisoo](https://github.com/APPS-sookmyung/2023-POCHAK-server/issues/3)
-- [🗒️ 게시물 작업 - dayeon](https://github.com/APPS-sookmyung/2023-POCHAK-server/issues/6)
+- [🐇 POCHAK server - sprint #1]()
+- [🐇 POCHAK server - sprint #2]()
