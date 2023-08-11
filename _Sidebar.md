@@ -13,5 +13,5 @@
 - [🖱️ 깃허브 규칙 정리](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%EA%B7%9C%EC%B9%99-%EC%A0%95%EB%A6%AC)
 
 ## 🛠️ Work Process
-- [🐇 POCHAK server - sprint #1]()
-- [🐇 POCHAK server - sprint #2]()
+- [🐇 POCHAK server - sprint #1](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/POCHAK-server-%E2%80%90-sprint-%231)
+- [🐇 POCHAK server - sprint #2](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/POCHAK-server-%E2%80%90-sprint-%232)
