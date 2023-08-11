@@ -10,9 +10,9 @@
 - [🍰 상속받은 클래스의 attribute가 저장되지 않을 때](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/%EC%83%81%EC%86%8D%EB%B0%9B%EC%9D%80-%ED%81%B4%EB%9E%98%EC%8A%A4%EC%9D%98-attribute%EA%B0%80-%EC%A0%80%EC%9E%A5%EB%90%98%EC%A7%80-%EC%95%8A%EC%9D%84-%EB%95%8C) by.Jisoo
 
 ## 🤝 Team Rules
-- [🖱️ Github rule]()
+- [🖱️ Github rule](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%EA%B7%9C%EC%B9%99-%EC%A0%95%EB%A6%AC)
 
 ## 🛠️ Work Process
 - [🎶 Github Repository](https://github.com/APPS-sookmyung/2023-POCHAK-server)
-- [🐇 POCHAK server - sprint #1]()
-- [🐇 POCHAK server - sprint #2]()
+- [🐇 POCHAK server - sprint #1](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/POCHAK-server-%E2%80%90-sprint-%231)
+- [🐇 POCHAK server - sprint #2](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/POCHAK-server-%E2%80%90-sprint-%232)
