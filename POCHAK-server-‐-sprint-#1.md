@@ -6,7 +6,7 @@
 7/23 ~ 8/10
 
 ## 🐇 Dayeon
-### API
+### 💡 API
 - Post API
     - 새로운 Post 업로드
     - 포스트 상세 페이지 조회
@@ -15,13 +15,13 @@
     - 댓글 등록
     - 댓글 조회
 
-### ALL Issues
+### 💡 ALL Issues
 - [#6 Post 작업하기](https://github.com/APPS-sookmyung/2023-POCHAK-server/issues/6)
 - [#13 Like 기능 작업하기](https://github.com/APPS-sookmyung/2023-POCHAK-server/issues/13)
 - [#17 Comment 기능 작업하기](https://github.com/APPS-sookmyung/2023-POCHAK-server/issues/17)
 
 ## 🐇 Goeun
-### API
+### 💡 API
 - Google Login API
     - 구글 회원가입
     - 구글 로그인
@@ -29,11 +29,11 @@
     - 로그아웃
     - jwt 추가
 
-### ALL Issues
+### 💡 ALL Issues
 - [#7 Google Login 작업하기](https://github.com/APPS-sookmyung/2023-POCHAK-server/issues/7)
 
 ## 🐇 Jisoo
-### API
+### 💡 API
 - Infra
     - 기본 인프라 설정 / 수정
 - Profile API
@@ -47,7 +47,7 @@
 - User API
     - handle 중복 검사
 
-### ALL Issues
+### 💡 ALL Issues
 - [#1 Spring Data DynamoDB 연결, 기본 인프라 설정](https://github.com/APPS-sookmyung/2023-POCHAK-server/issues/1)
 - [#3 Profile Tab 작업하기](https://github.com/APPS-sookmyung/2023-POCHAK-server/issues/3)
 - [#8 User PK, API 명세서 변경](https://github.com/APPS-sookmyung/2023-POCHAK-server/issues/8)
