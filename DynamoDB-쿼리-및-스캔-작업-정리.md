@@ -208,7 +208,7 @@ public interface UserCrudRepository extends DynamoDBCrudRepository<User, UserId>
 // USER - 원래 찾고자 했던 데이터
 "PartitionKey":{"S":"dayeon"},"followerUserHandles":{"SS":["jisoo"]},"message":{"S":"[0xed][0x95][0x9c] [0xec][0xa4][0x84] [0xec][0x86][0x8c][0xea][0xb0][0x9c] 111"},"lastModifiedDate":{"S":"2023-08-13T15:03:19.531Z"},"email":{"S":"dayeon@naver.com"},"SortKey":{"S":"USER#"},"name":{"S":"testUser1"},"profileImage":{"S":"https://11~~"}}],
 
-// 결과 - 3개 (찾고자 하는 데이터말고 다른 데이터가 섞임)
+// 결과 - 3개 (찾고자 하는 데이터 외에 다른 데이터가 섞임)
 "ScannedCount":3}"
 ```
 
