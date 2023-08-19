@@ -1,4 +1,4 @@
-# 📸 POCHAK - SERVER
+# 📸 POCHAK - SERVER TEAM
 
 <table align = "center">
   <tr align = "center">
