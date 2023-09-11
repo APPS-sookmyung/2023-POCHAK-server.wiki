@@ -3,6 +3,7 @@
 ## 📒 WWL (What We Learned)
 - [☁️ DynamoDB 쿼리 및 스캔 작업 정리](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/DynamoDB-%EC%BF%BC%EB%A6%AC-%EB%B0%8F-%EC%8A%A4%EC%BA%94-%EC%9E%91%EC%97%85-%EC%A0%95%EB%A6%AC)
 - [🗝️ Pochak 회원가입 & 로그인 로직 정리](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/Pochak-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-&-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%A1%9C%EC%A7%81-%EC%A0%95%EB%A6%AC)
+[🔊 DynamoDB 페이징 작업 정리](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/DDB-%ED%8E%98%EC%9D%B4%EC%A7%95%ED%95%98%EB%8A%94-%EB%B2%95-%EC%A0%95%EB%A6%AC)
 
 ## 🎯 Troubleshooting
 - [🛠️ Spring Data DynamoDB 연결 에러 해결 과정](https://github.com/APPS-sookmyung/2023-POCHAK-server/wiki/Spring-Data-DynamoDB-%EC%97%B0%EA%B2%B0-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
