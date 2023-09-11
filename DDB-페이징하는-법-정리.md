@@ -19,4 +19,12 @@ aws dynamodb query --table-name Movies \
 ```
 
 만약 5개 결과가 가져올 항목의 전부가 아니면 다음과 같이 `LastEvaluatedKey`가 반환됩니다.
+```
+2017-07-07 11:13:15,603 - MainThread - botocore.parsers - DEBUG - Response body:
+b'{"Count":5,"Items":[{"title":{"S":"A Bronx Tale"}},
+{"title":{"S":"A Perfect World"}},{"title":{"S":"Addams Family Values"}},
+{"title":{"S":"Alive"}},{"title":{"S":"Benny & Joon"}}],
+"LastEvaluatedKey":{"year":{"N":"1993"},"title":{"S":"Benny & Joon"}},
+"ScannedCount":5}'
+```
 
